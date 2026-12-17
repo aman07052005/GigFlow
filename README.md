@@ -14,7 +14,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-Backend-FFCA28?style=for-the-badge&logo=firebase)
 ![Tests](https://img.shields.io/badge/Tests-33%2F33_Passed-success?style=for-the-badge)
 
-[**Download Android APK**](https://expo.dev/accounts/amanyad2036/projects/gigflow/builds/74733ab1-bf76-46df-bc3d-9ef6e52bbff9)
+[**Download Android APK**](https://expo.dev/accounts/amanyad2036/projects/gigflow/builds/74733ab1-bf76-46df-bc3d-9ef6e52bbff9) | [**Watch Demo Video**](https://drive.google.com/file/d/1vceGysbRb15ZRbfyDAM-qAXRPHyjaIXa/view?usp=sharing)
 
 </div>
 
@@ -265,3 +265,4 @@ Metro development server.
 Built for the WhatBytes React Native Developer Intern Assignment
 
 </div>
+
