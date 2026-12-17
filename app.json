@@ -1,25 +1,36 @@
 {
   "expo": {
     "name": "GigFlow",
-    "slug": "GigFlow",
+    "slug": "gigflow",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/gigflow-icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gigflow.whatbytes"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/gigflow-adaptive.png",
+        "backgroundColor": "#21665C"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.gigflow.whatbytes"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "@react-native-vector-icons/ionicons"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "13759b64-6506-4780-b847-e2e9b2eb63f9"
+      }
+    },
+    "owner": "amanyad2036"
   }
 }
